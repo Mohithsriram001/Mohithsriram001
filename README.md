@@ -89,6 +89,17 @@ MSR Digital Technologies is a digital services startup focused on helping busine
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mohithsriram001&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohithsriram001&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mohithsriram001&theme=tokyonight&hide_border=true" />
+</p>
+
 ## 📚 Currently Learning
 
 - Advanced Python
