@@ -41,6 +41,12 @@ MSR Digital Technologies is a digital services startup focused on helping busine
 
 ## 🛠️ Technical Skills
 
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,mysql,flask,django,git,github,vscode" />
+</p>
+
+
 **Programming:** Python, Java (Basic), SQL
 
 **Web Development:** HTML, CSS, JavaScript, Flask (Basics), Django (Basics)
